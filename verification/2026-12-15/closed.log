@@ -1,0 +1,25 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+analytic f34a5482921096c7f0a7c40e43aca1dc21987635
+plausible 054b228ce0ac61d767c6e71ba73a24728f191b72
+LeanSearchClient 4fb58e749ef3fc0395fe274f6cab70c2ea85f1c9
+importGraph 8370c640afcd1cc3fb1cb9bf1560cc66eafee5e0
+proofwidgets 2f0f3520daeac2d9310ff25b7a877a0e5cdaa203
+aesop 66ff77cf0c4c898799e4b94d14db55f7a02d0c5a
+Qq ff055a2fcc835935e0ae607339b455a5f5896b4b
+batteries b4b25a3886a16daacaf6615c2eea7170a6e8f458
+Cli 50810f72af7618bee62fe9800dc26e806c188703
+nofile 1048576 max_map_count 1048576
+RH manifest SHA-256 af49e586c8a073ca0de4669cc68e32604a014b00bf574c931b0a47c2d0fe81f9
+Guarded Unconditional.lean SHA-256 a3b09eef2b8d2360ac031a99b6e55499a055b58245bc00aa09616a0471a0c7e7
++ -R . -o Unconditional.olean Unconditional.lean
+'riemannHypothesis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Karatsuba.karatsuba_of_RH' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Karatsuba.strong_short_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit 0 (2272.9 s)
+Unconditional.olean SHA-256 8441bd770d3b44ac02601cdf4fdbb64120ca398c9f62d6e10e83a4f1b90ba49b
++ ReplayNamed.lean
+Replaying Unconditional
+Kernel replay passed for Unconditional
+Exit 0 (1739.4 s)
+Closed theorem, exact type, axiom checks and kernel replay passed

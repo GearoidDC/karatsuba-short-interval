@@ -1,0 +1,118 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+analytic f34a5482921096c7f0a7c40e43aca1dc21987635
+plausible 054b228ce0ac61d767c6e71ba73a24728f191b72
+LeanSearchClient 4fb58e749ef3fc0395fe274f6cab70c2ea85f1c9
+importGraph 8370c640afcd1cc3fb1cb9bf1560cc66eafee5e0
+proofwidgets 2f0f3520daeac2d9310ff25b7a877a0e5cdaa203
+aesop 66ff77cf0c4c898799e4b94d14db55f7a02d0c5a
+Qq ff055a2fcc835935e0ae607339b455a5f5896b4b
+batteries b4b25a3886a16daacaf6615c2eea7170a6e8f458
+Cli 50810f72af7618bee62fe9800dc26e806c188703
+1/90 Littlewood.Statement
+2/90 Littlewood.ZeroIntegral
+3/90 Littlewood.Asymptotic
+4/90 Erdos985.Analytic.Perron.Kernel
+5/90 Erdos985.Analytic.Perron.Mellin
+6/90 Vendor.PNT.PrimeNumberTheoremAnd.Mathlib.Analysis.Calculus.Deriv.Polynomial
+7/90 Vendor.PNT.PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.AbsMax
+8/90 Erdos985.Analytic.Perron.Bounds
+9/90 Vendor.PNT.PrimeNumberTheoremAnd.Mathlib.Analysis.Meromorphic.DivisorHolomorphic
+10/90 Vendor.PNT.PrimeNumberTheoremAnd.Mathlib.Analysis.SpecialFunctions.Log.Dyadic
+11/90 Vendor.PNT.PrimeNumberTheoremAnd.Mathlib.Analysis.SpecialFunctions.Log.PosLog
+12/90 Vendor.PNT.PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.LocallyUniformLimit
+13/90 Vendor.PNT.PrimeNumberTheoremAnd.Mathlib.Topology.MetricSpace.Annulus
+14/90 Vendor.PNT.PrimeNumberTheoremAnd.Mathlib.Analysis.Meromorphic.DivisorSupport
+15/90 Vendor.PNT.PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.Norm
+16/90 Vendor.PNT.PrimeNumberTheoremAnd.Mathlib.Analysis.SpecialFunctions.Complex.LogBounds
+17/90 Vendor.PNT.PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.ValueDistribution.LogCounting.Basic
+18/90 Vendor.PNT.PrimeNumberTheoremAnd.Mathlib.Analysis.SpecialFunctions.Exp
+19/90 Vendor.PNT.PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.BorelCaratheodory
+20/90 Erdos985.Statement
+21/90 Erdos985.Analytic.Digamma.EulerMascheroni
+22/90 Erdos985.Analytic.XiOrder.LogGrowth
+23/90 Erdos985.Analytic.Principal.Bounds.Numerics
+24/90 Erdos985.Analytic.ExplicitFormula.Bounds.DigammaSeries
+25/90 Lindelof.GammaRatio
+26/90 Mertens.Statement
+27/90 Erdos985.Analytic.Perron.Residue
+28/90 Lindelof.ThreeLines
+29/90 Vendor.PNT.PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.CartanProductBound
+30/90 Erdos985.Analytic.Perron.Weighted
+31/90 Vendor.PNT.PrimeNumberTheoremAnd.Mathlib.Analysis.SpecialFunctions.Log.ExpGrowth
+32/90 Vendor.PNT.PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.WeierstrassFactor
+33/90 Vendor.PNT.PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.CartanBound
+34/90 Vendor.PNT.PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.ExpPoly
+35/90 Erdos985.Bach
+36/90 Lindelof.Statement
+37/90 Erdos985.Analytic.Digamma
+38/90 Mertens.Statement3
+39/90 Erdos985.Analytic.XiOrder.MellinBound
+40/90 Erdos985.Analytic.Perron
+41/90 Vendor.PNT.PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.ValueDistribution.LogCounting.Growth
+42/90 Vendor.PNT.PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.CanonicalProduct
+43/90 Vendor.PNT.PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.CartanInverseFactorBound
+44/90 Erdos985.Analytic.Constants.VonMangoldt
+45/90 Vendor.PNT.PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.ExpPoly.Growth
+46/90 Vendor.PNT.PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.DivisorIndex
+47/90 Erdos985.Analytic.XiOrder.Completed
+48/90 Littlewood.Kernel
+49/90 Vendor.PNT.PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.DivisorUnits
+50/90 Vendor.PNT.PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.DivisorConvergence
+51/90 Erdos985.Analytic.Constants
+52/90 Vendor.PNT.PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.DivisorFiber
+53/90 Erdos985.Analytic.XiGrowth
+54/90 Vendor.PNT.PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.DivisorComplement
+Vendor/PNT/PrimeNumberTheoremAnd/Mathlib/Analysis/Complex/DivisorPartialProductFactor.lean:47:10: warning: This simp argument is unused:
+  analyticOrderAt_eq_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+55/90 Vendor.PNT.PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.DivisorPartialProductFactor
+56/90 Vendor.PNT.PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.DivisorQuotientConvergence
+57/90 Vendor.PNT.PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.DivisorQuotientRemovable
+58/90 Vendor.PNT.PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.Divisor
+59/90 Vendor.PNT.PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.HadamardFactorization
+60/90 Vendor.PNT.PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.CartanMajorantBound
+61/90 Vendor.PNT.PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.HadamardFactorization.Summability
+62/90 Vendor.PNT.PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.HadamardFactorization.Growth
+63/90 Vendor.PNT.PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.HadamardFactorization.Order
+64/90 Erdos985.Analytic.Hadamard.Fiber
+65/90 Erdos985.Analytic.Hadamard
+66/90 Erdos985.Analytic.ExplicitFormula.Basic
+67/90 Erdos985.Analytic.Principal.Bounds.Xi
+68/90 Erdos985.Analytic.ExplicitFormula.Identity.Zeros
+69/90 Lindelof.RH
+70/90 Littlewood.Dirichlet
+71/90 Littlewood.Termwise
+72/90 Lindelof.Monotone
+73/90 Erdos985.Analytic.ExplicitFormula.StepA.GammaFactor
+74/90 Lindelof.LogZeta
+75/90 Erdos985.Analytic.ExplicitFormula.StepA
+76/90 Lindelof.Transfer
+77/90 Erdos985.Analytic.Principal.Identity.Zeros
+78/90 Littlewood.XiSide
+79/90 Lindelof.BorelCaratheodory
+80/90 Lindelof.Main
+81/90 Littlewood.GammaSide
+82/90 Littlewood.Explicit
+83/90 Mertens.InvZeta
+84/90 Littlewood.Integrate
+85/90 Littlewood.Bound
+86/90 Littlewood.Main
+Mertens/SharpSmall.lean:113:6: warning: Unused tactic linter: `push_cast at this` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+87/90 Mertens.SharpSmall
+Mertens/SharpLower.lean:236:23: warning: Variable name `h2` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h2
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+88/90 Mertens.SharpLower
+89/90 Mertens.SharpInvZeta
+90/90 Mertens.SharpInvZetaHalf
+Analytic closure complete

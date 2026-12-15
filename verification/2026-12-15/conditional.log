@@ -1,0 +1,114 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+analytic f34a5482921096c7f0a7c40e43aca1dc21987635
+plausible 054b228ce0ac61d767c6e71ba73a24728f191b72
+LeanSearchClient 4fb58e749ef3fc0395fe274f6cab70c2ea85f1c9
+importGraph 8370c640afcd1cc3fb1cb9bf1560cc66eafee5e0
+proofwidgets 2f0f3520daeac2d9310ff25b7a877a0e5cdaa203
+aesop 66ff77cf0c4c898799e4b94d14db55f7a02d0c5a
+Qq ff055a2fcc835935e0ae607339b455a5f5896b4b
+batteries b4b25a3886a16daacaf6615c2eea7170a6e8f458
+Cli 50810f72af7618bee62fe9800dc26e806c188703
+Registry Git blob c8db1684456cc46bf4d7089e4c9ac5e0397c311a
+SHA-256 2c0246c4222c4834963deae2f6ab512e91869007a1d7563b943cafc927e76728 Karatsuba.lean
+SHA-256 f6cf672e44a3720769e34ab8a9ff3f0197a17936e8de3a9f82799e441c973a27 PoissonTransfer.lean
+SHA-256 b46c4547999ca73cd5260a0962f80172c51ecc336ad84f5444802d9df692e38f HeightSelection.lean
+SHA-256 fc9e29b8ef368094ff1b2e38f29e29558d87ca67c9c543549181380fa6f8d97e HorizontalLine.lean
+SHA-256 3216ee7320615a6b378cbfeba35fbf0f0129bde2d165c30eab4dd0c591b88186 ShortInterval.lean
+SHA-256 d794f638e6993e71b7068083bbe6d32b0858ed4dc3d05d9c0cb7bba13630ee7b XiPoisson.lean
+SHA-256 c7be010e1241a94a8a5350143d281c94f1fc54d57309bf4286ebe16ba3b17e20 XiWindow.lean
+SHA-256 c61e21589906baa747ae7a1a390e8c0dc76c32902fc654dbf0f1fb75a2f5659c Anchor.lean
+SHA-256 e98b63ad835717981fbb8417104df6756df938b49fcbc6ee546aed6acb86959d Conditional.lean
+SHA-256 19860e181f8de8e4c4561bfddf45bca60ccf327ccd59bbecf7038a52fe6b6bba KaratsubaAudit.lean
+SHA-256 df5fe59652295b17c02c65113b58a2c5f64bdfce8a2503c070dfcc0d74be8134 Unconditional.lean
+Guarded Unconditional.lean SHA-256 a3b09eef2b8d2360ac031a99b6e55499a055b58245bc00aa09616a0471a0c7e7
++ -R . -o Karatsuba.olean Karatsuba.lean
+Exit 0 (5.2 s)
+Karatsuba.olean SHA-256 72dda97d3a03e160d701cbcfbe1b9dcda360b1b88adcf7ad66bb80eacc7c0b98
++ ReplayNamed.lean
+Replaying Karatsuba
+Kernel replay passed for Karatsuba
+Exit 0 (5.0 s)
++ -R . -o PoissonTransfer.olean PoissonTransfer.lean
+Exit 0 (2.4 s)
+PoissonTransfer.olean SHA-256 60b6049419afbf00ec8ed576731a6ebfd7443a5215f01ded7dd91f8ccd412fd5
++ ReplayNamed.lean
+Replaying PoissonTransfer
+Kernel replay passed for PoissonTransfer
+Exit 0 (2.4 s)
++ -R . -o HeightSelection.olean HeightSelection.lean
+Exit 0 (2.4 s)
+HeightSelection.olean SHA-256 c5cf3553f88f2158ca11bd5979faa4b9781d5a2f8c23abe62af6e248dca8c2e9
++ ReplayNamed.lean
+Replaying HeightSelection
+Kernel replay passed for HeightSelection
+Exit 0 (2.5 s)
++ -R . -o HorizontalLine.olean HorizontalLine.lean
+Exit 0 (2.6 s)
+HorizontalLine.olean SHA-256 896c57fcf88240516b8da628156cc5c4f30d95f4a8c354e9d471681b5bad8f15
++ ReplayNamed.lean
+Replaying HorizontalLine
+Kernel replay passed for HorizontalLine
+Exit 0 (2.8 s)
++ -R . -o ShortInterval.olean ShortInterval.lean
+Exit 0 (2.4 s)
+ShortInterval.olean SHA-256 fc937a2d5e66987882c615a292aa757993265ac25d45f72a6b268f7c7e07440b
++ ReplayNamed.lean
+Replaying ShortInterval
+Kernel replay passed for ShortInterval
+Exit 0 (2.6 s)
++ -R . -o XiPoisson.olean XiPoisson.lean
+Exit 0 (5.9 s)
+XiPoisson.olean SHA-256 b8030aec78221675d5462c21ac8d51121880439548ec1c69e100633333149f90
++ ReplayNamed.lean
+Replaying XiPoisson
+Kernel replay passed for XiPoisson
+Exit 0 (4.7 s)
++ -R . -o XiWindow.olean XiWindow.lean
+Exit 0 (4.2 s)
+XiWindow.olean SHA-256 ba2be62a0782f3c3ccfa030d2072f8b7fc6191748462eb4cec5badf99360504c
++ ReplayNamed.lean
+Replaying XiWindow
+Kernel replay passed for XiWindow
+Exit 0 (4.0 s)
++ -R . -o Anchor.olean Anchor.lean
+Exit 0 (6.8 s)
+Anchor.olean SHA-256 55ddc12bd66099243704267bdda04c8fa2b016e4ec0709aaf58333289bd832a8
++ ReplayNamed.lean
+Replaying Anchor
+Kernel replay passed for Anchor
+Exit 0 (4.3 s)
++ -R . -o Conditional.olean Conditional.lean
+Exit 0 (4.3 s)
+Conditional.olean SHA-256 e7e922b56dc65d5c9d0dc00d03ad715ce6f648da75de7180fa61b889265f0799
++ ReplayNamed.lean
+Replaying Conditional
+Kernel replay passed for Conditional
+Exit 0 (4.4 s)
++ KaratsubaAudit.lean
+'Karatsuba.continuous_log_zeta_at_separated_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Karatsuba.exists_separated_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Karatsuba.exists_gap_of_unit_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Karatsuba.sum_log_dist_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Karatsuba.rpow_neg_le_of_log_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Karatsuba.witness_of_local_estimates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Karatsuba.target_of_count_and_log_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Karatsuba.finite_window_of_poisson_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Karatsuba.poisson_kernel_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Karatsuba.poisson_sum_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Karatsuba.transfer_log_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Karatsuba.log_transfer_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit 0 (1.7 s)
++ ConditionalAudit.lean
+'Karatsuba.strong_short_interval_of_estimates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Karatsuba.xi_poisson' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Karatsuba.xi_gap_to_zeta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Karatsuba.eventually_xi_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Karatsuba.eventually_anchor_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Karatsuba.horizontal_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Karatsuba.karatsuba_of_RH' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit 0 (4.2 s)
++ --run BodyAxioms.lean Conditional Karatsuba.karatsuba_of_RH
+Karatsuba.karatsuba_of_RH: #[propext, Classical.choice, Quot.sound]
+Exit 0 (13.1 s)
+Conditional proof and exact type verified

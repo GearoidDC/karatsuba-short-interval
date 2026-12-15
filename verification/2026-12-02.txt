@@ -1,0 +1,13 @@
+Frozen statement hash c8db1684456cc46bf4d7089e4c9ac5e0397c311a verified.
+Lean 4.36.0 Linux x86-64, compiler 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9
+Exact-type guard included in the compiled file.
+Guarded Unconditional.lean SHA-256 a3b09eef2b8d2360ac031a99b6e55499a055b58245bc00aa09616a0471a0c7e7
+Unconditional.olean SHA-256 8441bd770d3b44ac02601cdf4fdbb64120ca398c9f62d6e10e83a4f1b90ba49b
+'riemannHypothesis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Karatsuba.karatsuba_of_RH' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Karatsuba.strong_short_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit 0, elapsed 3327.1 seconds.
+Replaying Unconditional
+Kernel replay passed for Unconditional
+Exit 0, elapsed 3501.5 seconds.
+Closed theorem passed exact typecheck, transitive axiom audit and exact-module kernel replay.
